@@ -1,7 +1,9 @@
 CARA MENJALANKAN PROJEK
 1. jalankan perintah untuk clone projek berikut: git clone https://github.com/harist13/harist-inventory.git (di cmd anda dengan lokasi di httdocs(XAMPP) atau di www(laragon))
 2. composer update
-3. php artisan serve (agar bisa lihat hasil di local)
+3. untuk nama db harist_inventory
+4. php artisan migrate dan db:seed
+5. php artisan serve (agar bisa lihat hasil di local)
 
 TERDAPAT FITUR INVENTORY SEBAGAI BERIKUT
 1. login/register
